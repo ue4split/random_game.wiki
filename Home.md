@@ -19,4 +19,15 @@ Welcome to the random_game wiki!
 
 * Collect resources / items first
 
+### Actors
 
+* Players, monsters, items,...
+
+### Mechanics
+
+* Jump, move, spells, teleport, collect, pickup, blend,...
+
+### Rules
+
+* Respawn time
+* 
