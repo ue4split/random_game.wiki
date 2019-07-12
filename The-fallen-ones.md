@@ -4,17 +4,23 @@ Game
 Top down camera
 
 1 - cinematic
+
 2 - main menu (start game, options, collectables, quit)
+
 3 - start game (new character, load character)
+
 4 - new character male/female (choose the race (human, elf, ogre, dwarf, 
     dragonborn(humanoid dragon), the thing(dark humanoid like undead)))
+
 5 - choose class ( human (warrior/assassin/beast master) 
                    elf(mage/necromancer/lightborn) 
                    ogre(warrior/tank/healer)
                    dwarf(healer/tank/specialist)
                    dragonborn(mage/beast master/dragon mage))
                    the thing(necromancer/assassin/shape shifter)
+
 6 - character customization 
+
 7 - screen with your character and options
                  ( story mode(easy, medium, hard, epic hard)(sp, co-op), 
                    dungeons (sp, co-op)(easy, medium, hard, epic hard) 
@@ -22,6 +28,7 @@ Top down camera
                    pvp (5v5 team match team who dies 1st loses, more modes in future)
 
 Goals
+
 8 - story mode - ( progress through story and find out what happend in Land of Kimor 
 		and who are the fallen ones, get gear and 
 		prepare your charackter for dungeons and raids)
@@ -34,6 +41,7 @@ Goals
     pvp - ( take battles in pvp arena and show your skills on 5v5 matches )
 
 Character building
+
 
 9 - items ( any charackter can have up to 10 items on themself (1x head, 1x torso, 1x pants, 
             1x boots, 1x sholders, 2x rings, 1x necless,1x main weapon,1x offhand weapon ))
